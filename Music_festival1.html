@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lollapalooza 2025 </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    /* New funky rock theme with black and white */
+    :root {
+        --primary-color: #ff3864; /* A pop of vibrant pink/red */
+        --secondary-color: #00f0ff; /* An electric blue accent */
+        --dark-bg: #1a1a1a; /* Dark gray for a sleek look */
+        --light-text: #f0f0f0; /* Off-white for contrast */
+        --accent-color: #ffffff; /* White for highlights */
+        --heading-font: 'Oswald', sans-serif;
+        --body-font: 'Montserrat', sans-serif;
+    }
+    body {
+        font-family: var(--body-font);
+        color: var(--light-text);
+        background-color: var(--dark-bg);
+        background-image: url('https://images.unsplash.com/photo-1516082260172-23f49b109e99?q=80&w=1770&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        filter: grayscale(80%); /* Makes the background mostly black and white */
+    }
+    .hero-section {
+        background: none;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        position: relative;
+    }
+    .hero-overlay {
+        background-color: rgba(0, 0, 0, 0.75);
+    }
+    .bg-gradient-custom {
+        background: linear-gradient(45deg, var(--secondary-color) 0%, var(--primary-color) 100%);
+    }
+    .navbar-brand, .nav-link {
+        font-family: var(--heading-font);
+    }
+    .btn-primary-custom {
+        background-color: var(--primary-color);
+        border-color: var(--primary-color);
+        box-shadow: 0 0 15px var(--primary-color);
+        transition: all 0.3s ease;
+    }
+    .btn-primary-custom:hover {
+        background-color: var(--secondary-color);
+        border-color: var(--secondary-color);
+        transform: scale(1.05);
+        box-shadow: 0 0 20px var(--secondary-color);
+    }
+    .card-artist {
+        background: rgba(255, 255, 255, 0.1);
+        border: 2px solid var(--accent-color);
+        box-shadow: 0 0 15px var(--accent-color);
+        transition: all 0.3s ease;
+        filter: grayscale(50%); /* A light grayscale on the artist cards */
+    }
+    .card-artist:hover {
+        transform: translateY(-15px) rotate(-2deg);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        border-color: var(--primary-color);
+        filter: grayscale(0%); /* Full color on hover */
+    }
+    .schedule-table {
+        background: rgba(0, 0, 0, 0.5);
+        border: 1px solid var(--accent-color);
+    }
+    .footer {
+        background-color: #0d0d1b;
+    }
+    .social-icon:hover {
+        color: var(--primary-color);
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Oswald', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--light-text);
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+    }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top bg-gradient-custom">
+    <div class="container">
+        <a class="navbar-brand" href="#">Lollapalooza ✨</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#lineup">Lineup</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#schedule">Schedule</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#tickets">Tickets</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <section class="hero-section text-white" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="display-1 fw-bold">Lollapalooza</h1>
+            <p class="lead mt-3 mb-5">
+                The most electrifying music festival of the year is here!
+                <br> December 15-19, 2025 | Bangalore,India
+            </p>
+            <a href="#tickets" class="btn btn-primary-custom btn-lg">Get Your Tickets Now!</a>
+        </div>
+    </section>
+
+    <section class="section bg-dark text-center" id="about">
+        <div class="container">
+            <h2 class="display-4 fw-bold mb-4">A Universe of Music Awaits 🌌</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <p class="lead">
+                        Lollapalooza is a four-day celebration of sound, art, and community. Featuring a curated lineup of world-renowned DJs and artists, immersive light installations, and gourmet food trucks, this is more than just a festival it's an experience. Come and lose yourself in the rhythm.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-dark text-center" id="lineup">
+        <div class="container">
+            <h2 class="display-4 fw-bold mb-5">The Stars of the Show 🌟</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-artist h-100">
+                        <img src="https://i.pinimg.com/1200x/61/36/98/613698b6c58c53f9c281a8af48136f9a.jpg" class="card-img-top" alt="Artist 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Anirudh Ravichander</h5>
+                            <p class="card-text text-muted">Headliner | Saturday</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-artist h-100">
+                        <img src="https://i.pinimg.com/736x/dc/3e/ce/dc3eceb4eb540d0207ca3e08820d4a93.jpg" alt="Artist 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Honey Singh</h5>
+                            <p class="card-text text-muted">Headliner | Friday</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-artist h-100">
+                        <img src="https://i.pinimg.com/736x/1e/28/41/1e2841ad0d943b8b994ffda37812437c.jpg" alt="Artist 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Hip Hop Tamizha</h5>
+                            <p class="card-text text-muted">Saturday</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-artist h-100">
+                        <img src="https://i.pinimg.com/736x/5a/5d/eb/5a5deb5680b72df8dc4108bcc0437c6e.jpg" alt="Artist 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Vijay Antony</h5>
+                            <p class="card-text text-muted">Sunday</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-gradient-custom text-center" id="schedule">
+        <div class="container">
+            <h2 class="display-4 fw-bold mb-5">Festival Schedule </h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <table class="table table-dark table-striped table-hover schedule-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Time</th>
+                                <th scope="col">Artist</th>
+                                <th scope="col">Stage</th>
+                                <th scope="col">Day</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2:00 PM - 3:00 PM</td>
+                                <td>Local Vibe</td>
+                                <td>Main Stage</td>
+                                <td>Friday</td>
+                            </tr>
+                            <tr>
+                                <td>3:30 PM - 4:30 PM</td>
+                                <td>Anirudh Ravichander</td>
+                                <td>Main Stage</td>
+                                <td>Friday</td>
+                            </tr>
+                            <tr>
+                                <td>4:30 PM - 5:30 PM</td>
+                                <td>Arjit Singh</td>
+                                <td>Cosmos Stage</td>
+                                <td>Friday</td>
+                            </tr>
+                            <tr>
+                                <td>6:00 PM - 7:00 PM</td>
+                                <td>Hip Hop Tamizha</td>
+                                <td>Main Stage</td>
+                                <td>Sunday</td>
+                            </tr>
+                            <tr>
+                                <td>7:30 PM - 9:00 PM</td>
+                                <td>Vijay Antony</td>
+                                <td>Main Stage</td>
+                                <td>Saturday</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-dark text-center" id="tickets">
+        <div class="container">
+            <h2 class="display-4 fw-bold mb-4">Grab Your Tickets 🎟</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="p-5 border rounded-3 bg-light text-dark">
+                        <h3>General Admission</h3>
+                        <p class="fs-4">INR 1500</p>
+                        <p>Access to all stages and festival grounds for one day.</p>
+                        <hr>
+                        <h3>VIP Pass</h3>
+                        <p class="fs-4">INR 5000</p>
+                        <p>Exclusive viewing areas, VIP lounge access, and complimentary drinks.</p>
+                        <button type="button" class="btn btn-primary-custom mt-3" data-bs-toggle="modal" data-bs-target="#ticketModal">
+                            Buy Tickets
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section bg-dark text-center" id="contact">
+        <div class="container">
+            <h2 class="display-4 fw-bold mb-4">Contact Us </h2>
+            <p class="lead mb-5">Have a question? We'd love to hear from you!</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="contact-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom btn-lg">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer text-center">
+    <div class="container">
+        <p>&copy; 2025 Lollapalooza. All Rights Reserved.</p>
+        <a href="#" class="text-decoration-none social-icon me-3"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-decoration-none social-icon me-3"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-decoration-none social-icon"><i class="fab fa-twitter"></i></a>
+    </div>
+</footer>
+
+<div class="modal fade" id="ticketModal" tabindex="-1" aria-labelledby="ticketModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content bg-dark text-light">
+            <div class="modal-header">
+                <h5 class="modal-title" id="ticketModalLabel">Buy Your Tickets</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Thank you for your interest! Ticket sales will go live soon. Stay tuned!</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawR8zUvKq50S0qgV1f3x2JzKx5T7s3A1v5g=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZle" crossorigin="anonymous"></script>
+
+<script>
+    // jQuery for Smooth Scrolling
+    $('a[href*="#"]').on('click', function(e) {
+        e.preventDefault();
+        $('html, body').animate({
+            scrollTop: $($(this).attr('href')).offset().top - 70 
+        }, 800);
+    });
+
+    // Form Submission Alert
+    $('#contact-form').on('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you for your message! We will get back to you soon.');
+        $(this)[0].reset();
+    });
+</script>
+
+</body>
+</html>
